@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    height: 7vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+}
+header div{
+    height: 100%;
+    width: 4%;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 14px;
+}
+.enter{
+    width: 6%;
+    margin-right: 15px;
+}
+.icons{
+    font-size: 17px;
+    width:4% ;
+}
+#body{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 7vh;
+}
+.div{
+    height: 80%;
+    width: 100%;
+    background-color: black;
+}
+#text{
+    width: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+#buttons{
+    margin-top: 10px;
+    height: 6vh;
+    width: 20%;
+    display: flex;
+    justify-content: space-evenly;
+}
+#learn_more{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(12, 164, 252);
+    border-radius: 30px;
+    font-size: 20px;
+}
+#buy{
+    height: 100%;
+    width: 30%;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgb(12, 164, 252);
+    border-radius: 30px;
+    color: rgb(12, 164, 252);
+}
+#image_div{
+    height: 60%;
+    width: 70%;
+    margin-left:250px;
+    margin-top: 20px;
+}
+#image{
+    height: 100%;
+    width: 100%;
+}
+#second{
+    padding-top: 10px;
+}
+.iphone{
+    background-color: rgb(253, 253, 253);
+}#image_div1{
+    height: 45vh;
+    width: 100%;
+}
+#image1{
+    height: 100%;
+    width: 100%;
+}
+#image2{
+    height: 100%;
+    width: 90%;
+}
